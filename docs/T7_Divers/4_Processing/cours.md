@@ -35,7 +35,8 @@ Chaque pixel de cette zone est repérée par des coordonnées dans le repère su
     - `point` : permet de dessiner un point (pixel). En paramètre, les coordonnées du point.
     - `line`: permet de tracer une ligne entre deux points. En paramètres, les coordonnées des deux points.
     - `rect`: permet de tracer un rectangle. En paramètres, les coordonnées du sommet haut-gauche, puis la largeur et la hauteur du rectangle.
-    - `ellipse`: permet de tracer une ellipse. En paramètres, les coordonnées du centre, puis la largeur et la hauteur (mettre la même valeur pour un cercle).
+    - `circle`: permet de tracer un cercle. En paramètres, les coordonnées du centre, puis le diamètre.
+    - `ellipse`: permet de tracer une ellipse. En paramètres, les coordonnées du centre, puis la largeur et la hauteur (mettre la même valeur pour un cercle ou utiliser `circle`).
 
 ??? note "Exemples"
     Copier-coller le code suivant et faire varier les paramètres pour bien les comprendre.

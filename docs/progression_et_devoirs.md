@@ -170,10 +170,24 @@
     - [T1 > exercices sur l'instruction conditionnelle ```#!python if``` ](./T1_Les_bases_de_Python/Chapitre_4:_L'instruction_conditionnelle_if/exercices.md)
     - [T1 > Les fonctions](./T1_Les_bases_de_Python/Chapitre_5:_Les_fonctions/cours.md)
     ??? note "Devoirs"
-    - [T1 > Exercice 2 sur l'instruction conditionnelle ```#!python if``` ](./T1_Les_bases_de_Python/Chapitre_4:_L'instruction_conditionnelle_if/exercices.md)
-    - Revoir le cours et les exercices déjà corrigés
+        - [T1 > Exercice 2 sur l'instruction conditionnelle ```#!python if``` ](./T1_Les_bases_de_Python/Chapitre_4:_L'instruction_conditionnelle_if/exercices.md)
+        - Revoir le cours et les exercices déjà corrigés
     
+!!! done "séance 20 (jeudi 26/11/2026):"
+    - Conférence
+
+!!! done "séance 21 (mardi 01/12/2026):"
+    - Exercices boucle for P5 sur Capytale (cfef-4055579)
+    - [T1 > exercices sur l'instruction conditionnelle ```#!python if``` ](./T1_Les_bases_de_Python/Chapitre_4:_L'instruction_conditionnelle_if/exercices.md)
+    - [T1 > Les fonctions](./T1_Les_bases_de_Python/Chapitre_5:_Les_fonctions/cours.md)
+    ??? note "Devoirs"
+        - [T1 > Exercice 2 sur l'instruction conditionnelle ```#!python if``` ](./T1_Les_bases_de_Python/Chapitre_4:_L'instruction_conditionnelle_if/exercices.md) à faire sur Capytale (cfef-4055579)
+        - Création libre (représenter une maison vue de l'extérieur — code : cfef-4055579 )
+        - Revoir le cours et les exercices déjà corrigés
     
+
+    
+
 
 
 
