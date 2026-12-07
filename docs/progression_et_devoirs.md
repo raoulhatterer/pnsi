@@ -186,6 +186,13 @@
         - Revoir le cours et les exercices déjà corrigés
     
 
+!!! done "séance 22 (jeudi 03/12/2026):"
+    - [T1 > Les fonctions](./T1_Les_bases_de_Python/Chapitre_5:_Les_fonctions/cours.md)
+    - Espaces de noms, documenter une fonction, tester avec assert 
+    ??? note "Devoirs"
+        - Exercice 1 du cours (FizzBuzz)
+        - Revoir le cours, les exemples et les exercices déjà corrigés
+    
     
 
 

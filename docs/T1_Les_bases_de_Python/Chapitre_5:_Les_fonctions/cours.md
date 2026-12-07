@@ -1,5 +1,8 @@
 # Chapitre 5: Les fonctions
 
+{{ initexo(0)}}
+
+
 ![image](data/meme.jpg){: .center width=40%}
 
 
@@ -480,7 +483,7 @@ AssertionError
 
 Il faut vérifier que les tests couvrent toutes les situations possibles, mais ce n'est pas toujours facile !
 
-!!! example "Exercice"
+!!! example "{{ exercice() }}"
     === "Énoncé"
         On considère (à nouveau !) le jeu du FizzBuzz. 
      
