@@ -193,7 +193,16 @@
         - Exercice 1 du cours (FizzBuzz)
         - Revoir le cours, les exemples et les exercices déjà corrigés
     
+
+
+!!! done "séance 23 (mardi 08/12/2026):"
+    - [T1 > Les fonctions > Exercices](./T1_Les_bases_de_Python/Chapitre_5:_Les_fonctions/exercices.md)
+    - Exercices 1 à 4
+    ??? note "Devoirs"
+        - Exercice 5
+        - Revoir le cours, les exemples et les exercices déjà corrigés
     
+
 
 
 
