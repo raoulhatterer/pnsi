@@ -202,6 +202,13 @@
         - Exercice 5
         - Revoir le cours, les exemples et les exercices déjà corrigés
     
+!!! done "séance 24 (jeudi 10/12/2026):"
+    - [T1 > Les fonctions > Exercices](./T1_Les_bases_de_Python/Chapitre_5:_Les_fonctions/exercices.md)
+    - Exercices 5 à 9
+    ??? note "Devoirs"
+        - Exercice 10
+        - Revoir le cours, les exemples et les exercices déjà corrigés
+    
 
 
 
@@ -213,12 +220,6 @@
 {#         C-c i pour insérer la date   
 
 
-
-!!! done "séance 10 (jeudi 9/10/2025):"
-    - Correction des exercices sur la boucle `while`
-    - exercices de la page d'exercices If else elif (code capytale 9fee-4323961)
-    ??? note "Devoirs"
-        - exercices finir de la page d'exercices If else elif (code capytale 9fee-4323961)    
    
    
 !!! done "séance 11 (mardi 14/10/2025):"
