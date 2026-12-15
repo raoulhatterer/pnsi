@@ -210,6 +210,14 @@
         - Revoir le cours, les exemples et les exercices déjà corrigés
     
 
+!!! done "séance 25 (mardi 15/12/2026):"
+    - [T1 > Les fonctions > Exercices](./T1_Les_bases_de_Python/Chapitre_5:_Les_fonctions/exercices.md)
+    - Exercice 10
+    - [T2 > Les listes](T2_Representation_des_donnees/Chapitre_1:_Listes/cours.md)   
+    ??? note "Devoirs"
+        - Réviser le contrôle portant sur tout le thème 1 programmé à la rentrée. 
+        - Revoir le cours, les exemples et les exercices déjà corrigés
+
 
 
 
@@ -247,7 +255,6 @@
 
 !!! done "séance 14 (jeudi 6/11/2025):"
     - Contrôle sur le thème 1 (Les bases de Python)
-    - [T2 > Les listes](T2_Representation_des_donnees/Chapitre_1:_Listes/cours.md)   
     ??? note "Devoirs"
         - Étudier Tout le cours sur les listes    
 
