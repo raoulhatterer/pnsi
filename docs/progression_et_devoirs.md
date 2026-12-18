@@ -218,6 +218,12 @@
         - Réviser le contrôle portant sur tout le thème 1 programmé à la rentrée. 
         - Revoir le cours, les exemples et les exercices déjà corrigés
 
+!!! done "séance 26 (jeudi 17/12/2026):"
+    - [T2 > Les listes (jusqu'aux listes par compréhension](T2_Representation_des_donnees/Chapitre_1:_Listes/cours.md)   
+    ??? note "Devoirs"
+        - Réviser le contrôle portant sur tout le thème 1 programmé à la rentrée. 
+        - Revoir le cours, les exemples et les exercices déjà corrigés
+
 
 
 
